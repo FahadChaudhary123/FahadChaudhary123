@@ -5,7 +5,7 @@
 I build production web apps and LLM agents end to end — from data model and API to UI, deployment, and evals.
 Currently a Software Engineer at **Ayshx**, shipping MERN modules for real estate platforms, and building agentic AI in Python.
 
-📍 Lahore, Pakistan · Open to remote roles and contract work
+📍 Lahore, Pakistan · Open to remote roles and contract work  
 🌐 [Portfolio](https://fahad-taj-portfolio.vercel.app) · 💼 [LinkedIn](https://linkedin.com/in/muhammad-fahad-taj-57941627b) · 📫 [webbyfahad@gmail.com](mailto:webbyfahad@gmail.com)
 
 ---
